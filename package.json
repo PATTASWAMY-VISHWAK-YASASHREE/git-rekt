@@ -19,7 +19,7 @@
   "license": "ISC",
   "dependencies": {
     "@google/generative-ai": "^0.24.1",
-    "next": "^15.4.7",
+    "next": "^16.1.5",
     "react": "^19.1.1",
     "react-dom": "^19.1.1"
   },
